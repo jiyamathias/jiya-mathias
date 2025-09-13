@@ -6,7 +6,7 @@ import './globals.css'
 
 export const metadata: Metadata = {
   title: 'Mathias Jiya - Software Engineer',
-  description: 'Mathias Jiya - Portfolio website',
+  description: 'I build high-performance backend systems and APIs using Go. Specializing in scalable microservices, distributed systems, and robust data infrastructure that powers modern applications',
   generator: 'v0.app',
 }
 

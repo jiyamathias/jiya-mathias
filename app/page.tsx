@@ -626,7 +626,7 @@ export default function Portfolio() {
                     >
                       <Mail className="w-4 h-4 mr-2" />
                       <span className="hidden sm:inline">mathias@jiyamathias.com</span>
-                      <span className="sm:hidden">Email Me</span>
+                      <span className="sm:hidden">Send An Email</span>
                     </Button>
                     {/* <Button
                       variant="outline"
